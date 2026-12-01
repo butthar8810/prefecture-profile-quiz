@@ -1,1 +1,47 @@
-<!doctype html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>都道府県プロフィールクイズ</title><link rel="stylesheet" href="css/style.css"><script src="js/slide.js" defer></script><script src="js/quiz.js" defer></script></head><body><header><h1>都道府県プロフィールクイズ</h1><button id="rule-btn" aria-expanded="false" aria-controls="rules">遊び方</button></header><main><section id="rules" hidden><h2>遊び方</h2><p>47都道府県から重複なしで10問出題。ヒントを1枚以上めくり、都道府県を選択してください。正解すると11−開いた枚数の得点、不正解は0点です。最高100点。</p></section><div class="stats"><span id="progress">読み込み中</span><span id="score">0点</span><span id="best">最高 0点</span></div><h2 id="prompt">ヒントから都道府県を当てよう！</h2><div id="cards-form"></div><form id="answer-form"><label for="search">都道府県名で絞り込み</label><input id="search" placeholder="例：北海道、ほっかいどう"><label for="answer-input">回答</label><select id="answer-input" required></select><button id="submit-btn" disabled>回答する</button></form><section id="result" aria-live="polite"></section><button id="next" hidden>次の問題へ</button><button id="retry" hidden>もう一度遊ぶ</button><button id="share" hidden>Xで結果を共有</button><p id="error" role="alert"></p></main><footer>学習用オリジナルクイズ</footer></body></html>
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>都道府県プロフィールクイズ</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/slide.js" defer></script>
+        <script src="js/quiz.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>都道府県プロフィールクイズ</h1>
+            <button id="rule-btn" aria-expanded="false" aria-controls="rules">遊び方</button>
+        </header>
+        <main>
+            <section id="rules" hidden>
+                <h2>遊び方</h2>
+                <p>
+                    47都道府県から重複なしで10問出題。
+                    ヒントを1枚以上めくり、都道府県を選択してください。
+                    正解すると11−開いた枚数の得点、不正解は0点です。最高100点。
+                </p>
+            </section>
+            <div class="stats">
+                <span id="progress">読み込み中</span>
+                <span id="score">0点</span>
+                <span id="best">最高 0点</span>
+            </div>
+            <h2 id="prompt">ヒントから都道府県を当てよう！</h2>
+            <div id="cards-form"></div>
+            <form id="answer-form">
+                <label for="search">都道府県名で絞り込み</label>
+                <input id="search" placeholder="例：北海道、ほっかいどう">
+                <label for="answer-input">回答</label>
+                <select id="answer-input" required></select>
+                <button id="submit-btn" disabled>回答する</button>
+            </form>
+            <section id="result" aria-live="polite"></section>
+            <button id="next" hidden>次の問題へ</button>
+            <button id="retry" hidden>もう一度遊ぶ</button>
+            <button id="share" hidden>Xで結果を共有</button>
+            <p id="error" role="alert"></p>
+        </main>
+        <footer>学習用オリジナルクイズ</footer>
+    </body>
+</html>
